@@ -31,7 +31,7 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 - **Monitor de preços de jogos** (em desenvolvimento): bot de Discord que acompanha preços de jogos em reais e avisa a comunidade quando uma oferta entra no valor definido, com site de histórico de preços.
 - **[Sabor Express](https://github.com/Ticami/Sabor-Express)**: otimizador de rotas de entrega em Flask (vizinho mais próximo + 2-opt), com mapa e exportação em CSV.
 - **[Simulab](https://github.com/Ticami/Simulab)**: gerador de simulados em Node.js/Express para praticar por matéria.
-- **[Gestão de Medicamentos](https://github.com/Ticami/Gestao_de_Medicamentos_-_Casa_de_Repouso)**: app Streamlit com agenda de medicação e lembretes por Telegram.
+- **Gestão de Medicamentos** (repositório privado): app Streamlit com agenda de medicação e lembretes por Telegram.
 
 ## Tecnologias
 
@@ -53,9 +53,6 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 ## GitHub
 
 <div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ticami&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ticami&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://raw.githubusercontent.com/Ticami/Ticami/output/github-contribution-grid-snake-dark.svg" alt="Contribuições" />
 
