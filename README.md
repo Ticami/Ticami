@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Sou formado em Engenharia da Computação pela UniFECAF e faço pós-graduação em Engenharia de Software.
+Formado em Engenharia da Computação e pós-graduação em Engenharia de Software em andamento.
 
 Trabalhei com pricing e S&OP na Vivo e na Unilever, onde usei Python, SQL e Excel para automatizar rotinas de dados. Na Vivo também montei agentes de IA com Microsoft Copilot para padronizar a formatação de dados.
 
