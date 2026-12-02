@@ -28,7 +28,7 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 ## Projetos
 
 - **[SEARCHING](https://github.com/Ticami/SEARCHING)**: sistema que coleta o preço de produtos em lojas online, tira um print da página como evidência e guarda o histórico. Backend em Python (Flask e Selenium) e interface em React, com agendamento da coleta, galeria de prints e gráficos de preço. Nasceu de uma necessidade real de pricing e está sendo reformulado.
-- **Monitor de preços de jogos** (em desenvolvimento): bot de Discord que acompanha preços de jogos em reais e avisa a comunidade quando uma oferta entra no valor definido, com site de histórico de preços.
+- **[Yasmani](https://github.com/Ticami/yasmani)**: bot de Discord que acompanha preços de jogos na Steam, Epic e Nuuvem em reais e avisa, marcando só quem pediu, quando o preço cai até o valor escolhido. Python, TypeScript, Cloudflare Workers e PostgreSQL, rodando sem custo.
 - **[Sabor Express](https://github.com/Ticami/Sabor-Express)**: otimizador de rotas de entrega em Flask (vizinho mais próximo + 2-opt), com mapa e exportação em CSV.
 - **[Simulab](https://github.com/Ticami/Simulab)**: gerador de simulados em Node.js/Express para praticar por matéria.
 - **Gestão de Medicamentos** (repositório privado): app Streamlit com agenda de medicação e lembretes por Telegram.
@@ -43,6 +43,7 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
