@@ -25,6 +25,11 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 - Boas práticas de engenharia de software
 - Inglês
 
+## Projetos
+
+- **[SEARCHING](https://github.com/Ticami/SEARCHING)**: sistema que coleta o preço de produtos em lojas online, tira um print da página como evidência e guarda o histórico. Backend em Python (Flask e Selenium) e interface em React, com agendamento da coleta, galeria de prints e gráficos de preço. Nasceu de uma necessidade real de pricing e está sendo reformulado.
+- **Monitor de preços de jogos** (em desenvolvimento): bot de Discord que acompanha preços de jogos em reais e avisa a comunidade quando uma oferta entra no valor definido, com site de histórico de preços.
+
 ## Tecnologias
 
 <div align="center">
