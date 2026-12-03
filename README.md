@@ -18,14 +18,6 @@ Tenho experiência prática em dados e automação: na Vivo e na Unilever atuei 
 
 Busco uma vaga em dados, BI ou desenvolvimento, onde eu possa transformar processos manuais em soluções mais eficientes. Aceito presencial, híbrido ou remoto, em São Paulo.
 
-## No que estou focado
-
-- Análise de dados e dashboards em Power BI
-- Engenharia de dados
-- Automação de processos com Python e SQL
-- Boas práticas de engenharia de software
-- Inglês
-
 ## Projetos
 
 - **[SEARCHING](https://github.com/Ticami/SEARCHING)**: sistema que coleta o preço de produtos em lojas online, tira um print da página como evidência e guarda o histórico. Backend em Python (Flask e Selenium) e interface em React, com agendamento da coleta, galeria de prints e gráficos de preço. Nasceu de uma necessidade real de pricing e está sendo reformulado.
@@ -38,7 +30,7 @@ Busco uma vaga em dados, BI ou desenvolvimento, onde eu possa transformar proces
 
 <div align="center">
 
-<img src="assets/stack.svg" alt="Tecnologias: Python, SQL, PostgreSQL, Power BI, Excel, Java, Flask, React, TypeScript, JavaScript, Docker, Cloudflare, Git" width="100%"/>
+<img src="assets/stack.svg" alt="Tecnologias: Python, SQL, Power BI, Excel, Flask, React, JavaScript, Cloudflare, Git" width="100%"/>
 
 </div>
 
