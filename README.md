@@ -31,7 +31,6 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 - **[Yasmani](https://github.com/Ticami/yasmani)**: bot de Discord que acompanha preços de jogos na Steam, Epic e Nuuvem em reais e avisa, marcando só quem pediu, quando o preço cai até o valor escolhido. Python, TypeScript, Cloudflare Workers e PostgreSQL, rodando sem custo.
 - **[Sabor Express](https://github.com/Ticami/Sabor-Express)**: otimizador de rotas de entrega em Flask (vizinho mais próximo + 2-opt), com mapa e exportação em CSV.
 - **[Simulab](https://github.com/Ticami/Simulab)**: gerador de simulados em Node.js/Express para praticar por matéria.
-- **Gestão de Medicamentos** (repositório privado): app Streamlit com agenda de medicação e lembretes por Telegram.
 
 ## Tecnologias
 
