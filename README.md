@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=160&section=header&text=Mateus%20Ticami&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%"/>
+<img src="assets/header.svg" alt="Mateus Ticami" width="100%"/>
 
-<a href="https://github.com/Ticami">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=4FC3F7&center=true&vCenter=true&width=520&lines=Engenharia+da+Computa%C3%A7%C3%A3o;P%C3%B3s+em+Engenharia+de+Software;Python%2C+SQL+e+Automa%C3%A7%C3%A3o+de+dados" alt="Typing SVG" />
-</a>
+<br/>
+
+<img src="assets/terminal.svg" alt="Terminal: Mateus Ticami, Engenharia da Computação, foco em dados e automação, procurando a primeira vaga em TI" width="720"/>
 
 </div>
 
@@ -29,6 +29,7 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 
 - **[SEARCHING](https://github.com/Ticami/SEARCHING)**: sistema que coleta o preço de produtos em lojas online, tira um print da página como evidência e guarda o histórico. Backend em Python (Flask e Selenium) e interface em React, com agendamento da coleta, galeria de prints e gráficos de preço. Nasceu de uma necessidade real de pricing e está sendo reformulado.
 - **[Yasmani](https://github.com/Ticami/yasmani)**: bot de Discord que acompanha preços de jogos na Steam, Epic e Nuuvem em reais e avisa, marcando só quem pediu, quando o preço cai até o valor escolhido. Python, TypeScript, Cloudflare Workers e PostgreSQL, rodando sem custo.
+- **[Last Filter](https://github.com/Ticami/last-filter)**: CLI e skill do Claude Code que audita segredos, revisa a segurança, gera prints e GIFs e deixa o README de um projeto pronto para publicar. Usada nos meus próprios repositórios.
 - **[Sabor Express](https://github.com/Ticami/Sabor-Express)**: otimizador de rotas de entrega em Flask (vizinho mais próximo + 2-opt), com mapa e exportação em CSV.
 - **[Simulab](https://github.com/Ticami/Simulab)**: gerador de simulados em Node.js/Express para praticar por matéria.
 
@@ -36,17 +37,7 @@ Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvim
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="assets/stack.svg" alt="Tecnologias: Python, SQL, PostgreSQL, Power BI, Excel, Java, Flask, React, TypeScript, JavaScript, Docker, Cloudflare, Git" width="100%"/>
 
 </div>
 

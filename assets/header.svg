@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Mateus Ticami">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset="0.55" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="200" rx="14"/></clipPath>
+</defs>
+<style>
+.n{font:700 46px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#fff;animation:in 1.2s ease-out both}
+.s{font:400 17px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#4fc3f7;animation:in 1.2s .5s ease-out both}
+.w1{animation:w 14s linear infinite} .w2{animation:w 9s linear infinite reverse}
+.d{animation:f 4s ease-in-out infinite}
+@keyframes w{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes f{0%,100%{opacity:.15}50%{opacity:.7}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1000" height="200" fill="url(#bg)"/>
+<g fill="#fff">
+<circle class="d" cx="120" cy="40" r="2"/><circle class="d" style="animation-delay:1s" cx="330" cy="70" r="1.6"/>
+<circle class="d" style="animation-delay:2s" cx="610" cy="34" r="2"/><circle class="d" style="animation-delay:.5s" cx="840" cy="60" r="1.8"/>
+<circle class="d" style="animation-delay:3s" cx="930" cy="110" r="1.4"/>
+</g>
+<g class="w2" opacity=".18"><path fill="#4fc3f7" d="M0 150 Q125 120 250 150 T500 150 T750 150 T1000 150 T1250 150 T1500 150 V200 H0Z"/></g>
+<g class="w1" opacity=".28"><path fill="#4fc3f7" d="M0 165 Q125 140 250 165 T500 165 T750 165 T1000 165 T1250 165 T1500 165 V200 H0Z"/></g>
+<text class="n" x="500" y="94" text-anchor="middle">Mateus Ticami</text>
+<text class="s" x="500" y="130" text-anchor="middle">Engenharia da Computação · Dados · Automação · Desenvolvimento</text>
+</g></svg>
