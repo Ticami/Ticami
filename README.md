@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/terminal.svg" alt="Terminal: Mateus Ticami, Engenharia da Computação, foco em dados e automação, procurando a primeira vaga em TI" width="720"/>
+<img src="assets/terminal.svg" alt="Terminal: Mateus Ticami, Engenharia da Computação, foco em dados e automação, buscando vaga em dados, BI ou desenvolvimento" width="720"/>
 
 </div>
 
@@ -12,15 +12,16 @@
 
 ## Sobre mim
 
-Formado em Engenharia da Computação e pós-graduação em Engenharia de Software em andamento.
+Engenheiro da Computação, com pós-graduação em Engenharia de Software em andamento.
 
-Trabalhei com pricing e S&OP na Vivo e na Unilever, onde usei Python, SQL e Excel para automatizar rotinas de dados. Na Vivo também montei agentes de IA com Microsoft Copilot para padronizar a formatação de dados.
+Tenho experiência prática em dados e automação: na Vivo e na Unilever atuei com pricing e S&OP, usando Python, SQL, Excel e Power BI para automatizar rotinas e apoiar decisões. Na Vivo também montei agentes de IA com Microsoft Copilot para padronizar a formatação de dados.
 
-Agora procuro minha primeira vaga em TI, de preferência em dados ou desenvolvimento. Aceito presencial, híbrido ou remoto.
+Busco uma vaga em dados, BI ou desenvolvimento, onde eu possa transformar processos manuais em soluções mais eficientes. Aceito presencial, híbrido ou remoto, em São Paulo.
 
 ## No que estou focado
 
-- Engenharia e análise de dados
+- Análise de dados e dashboards em Power BI
+- Engenharia de dados
 - Automação de processos com Python e SQL
 - Boas práticas de engenharia de software
 - Inglês
