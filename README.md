@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Mateus Ticami" width="100%"/>
-
 <br/>
 
 <img src="assets/terminal.svg" alt="Terminal: Mateus Ticami, Engenharia da Computação, foco em dados e automação, buscando vaga em dados, BI ou desenvolvimento" width="720"/>
