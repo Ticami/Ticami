@@ -2,7 +2,11 @@
 
 <br/>
 
-<img src="assets/terminal.svg" alt="Terminal: Mateus Ticami, Engenharia da Computação, foco em dados e automação, buscando vaga em dados, BI ou desenvolvimento" width="720"/>
+<img src="assets/terminal.svg" alt="Terminal: Mateus Ticami, Engenharia da Computação, manutenção e diagnóstico eletrônico, foco em automação industrial" width="720"/>
+
+<br/>
+
+<img src="assets/osciloscopio.svg" alt="Osciloscópio animado com uma onda senoidal e uma onda quadrada" width="720"/>
 
 </div>
 
@@ -10,25 +14,30 @@
 
 ## Sobre mim
 
-Engenheiro da Computação, com pós-graduação em Engenharia de Software em andamento.
+Engenheiro da Computação (UniFECAF, 2025) com prática de bancada em eletrônica. Hoje trabalho em uma assistência técnica, onde diagnostico defeitos em televisores, substituo placas principais, fontes de alimentação e barras de LED e faço a solda de componentes.
 
-Tenho experiência prática em dados e automação: na Vivo e na Unilever atuei com pricing e S&OP, usando Python, SQL, Excel e Power BI para automatizar rotinas e apoiar decisões. Na Vivo também montei agentes de IA com Microsoft Copilot para padronizar a formatação de dados.
+Antes, passei pela Unilever (Kibon), como jovem aprendiz na área de S&OP, e pela Vivo, como estagiário de Pricing. Lá desenvolvi um agente no Microsoft Copilot que automatizou a transcrição de cartas de rebate para planilha, reduzindo cerca de 40 minutos de trabalho por carta.
 
-Busco uma vaga em dados, BI ou desenvolvimento, onde eu possa transformar processos manuais em soluções mais eficientes. Aceito presencial, híbrido ou remoto, em São Paulo.
+Busco uma vaga em manutenção eletrônica, testes, assistência de engenharia ou automação industrial na Grande São Paulo.
 
-## Projetos
+## Projetos de hardware
 
-- **[SEARCHING](https://github.com/Ticami/SEARCHING)**: sistema que coleta o preço de produtos em lojas online, tira um print da página como evidência e guarda o histórico. Backend em Python (Flask e Selenium) e interface em React, com agendamento da coleta, galeria de prints e gráficos de preço. Nasceu de uma necessidade real de pricing e está sendo reformulado.
-- **[Yasmani](https://github.com/Ticami/yasmani)**: bot de Discord que acompanha preços de jogos na Steam, Epic e Nuuvem em reais e avisa, marcando só quem pediu, quando o preço cai até o valor escolhido. Python, TypeScript, Cloudflare Workers e PostgreSQL, rodando sem custo.
-- **[Last Filter](https://github.com/Ticami/last-filter)**: CLI e skill do Claude Code que audita segredos, revisa a segurança, gera prints e GIFs e deixa o README de um projeto pronto para publicar. Usada nos meus próprios repositórios.
+- **Robô de Sumô (UniFECAF)**: robô para competição de sumô com ESP32. Fiz o projeto inteiro: montagem mecânica, circuito eletrônico e programação.
+- **Fonte de alimentação ajustável a transistor (UniFECAF)**: fonte com saída de tensão variável controlada por circuito transistorizado.
+
+## Automação e software
+
+- **[SEARCHING](https://github.com/Ticami/SEARCHING)**: coleta o preço de produtos em lojas online, tira um print da página como evidência e guarda o histórico. Python (Flask e Selenium) e React, com agendamento da coleta e gráficos de preço.
+- **[Yasmani](https://github.com/Ticami/yasmani)**: bot de Discord que acompanha preços de jogos na Steam, Epic e Nuuvem e avisa quem pediu quando o preço cai. Python, TypeScript, Cloudflare Workers e PostgreSQL.
+- **[Last Filter](https://github.com/Ticami/last-filter)**: CLI que audita segredos, revisa a segurança e prepara o README de um projeto antes de publicar.
 - **[Sabor Express](https://github.com/Ticami/Sabor-Express)**: otimizador de rotas de entrega em Flask (vizinho mais próximo + 2-opt), com mapa e exportação em CSV.
 - **[Simulab](https://github.com/Ticami/Simulab)**: gerador de simulados em Node.js/Express para praticar por matéria.
 
-## Tecnologias
+## Ferramentas e conhecimentos
 
 <div align="center">
 
-<img src="assets/stack.svg" alt="Tecnologias: Python, SQL, Power BI, Excel, Flask, React, JavaScript, Cloudflare, Git" width="100%"/>
+<img src="assets/stack.svg" alt="Diagnóstico eletrônico, soldagem, multímetro, fontes de alimentação, ESP32, Python, Excel, Power BI, Microsoft Copilot, Flask, React, Git" width="100%"/>
 
 </div>
 
